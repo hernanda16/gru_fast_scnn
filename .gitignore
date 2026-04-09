@@ -1,0 +1,12 @@
+.vscode
+venv
+__pycache__
+output
+*.onnx
+*.engine
+models
+video
+main.py
+nydus*
+tr.py
+learn
